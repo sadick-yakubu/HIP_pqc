@@ -1,0 +1,13 @@
+Parameter,Value,Source
+Microcontroller,Nordic nRF52840,nRF52840 Product Spec v1.7
+Clock Frequency,64 MHz,nRF52840 Product Spec
+Active Current,12.0 mA @ 3V,nRF52840 Product Spec
+RAM,256 KB,nRF52840 Product Spec
+Flash,1 MB,nRF52840 Product Spec
+BLE Version,5.0,nRF52840 Product Spec
+Battery Capacity,200 mAh @ 3V,Typical CR2032
+ECG Sampling Rate,250 Hz,ANSI/AAMI EC13
+SpO2 Sampling Rate,1 Hz,ISO 80601-2-61
+Simulation Duration,24 hours per run,This thesis
+Number of Runs per Config,30,This thesis
+Loss Model,Gilbert-Elliott (2-state),Literature

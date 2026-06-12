@@ -1,0 +1,6 @@
+Protocol,Sign Energy (J/24h),Chain Energy (J/24h),Total Crypto Energy (J/24h),Battery Impact (%),Energy Reduction vs Naive PQC
+Naive PQC (ML-DSA-65),13936.05,0.00,13936.05,645.2%,Baseline
+"HIP (ML-DSA-65, N=4500)",3.10,14.69,17.79,0.8%,99.9%
+"HIP (ML-DSA-44, N=4500)",2.13,14.69,16.81,0.8%,99.9%
+Classical ECDSA+HMAC,1.62,14.69,16.31,0.8%,99.9%
+LiteQSign,5.47,0.00,5.47,0.3%,100.0%

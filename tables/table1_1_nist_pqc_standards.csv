@@ -1,0 +1,6 @@
+Algorithm,Type,Security Level,Signature/Ciphertext Size,Primary Use Case
+ML-KEM-768,KEM,Level 3 (192-bit),"1,088 bytes",Key establishment
+ML-DSA-65,Signature,Level 3 (192-bit),"3,309 bytes",Digital signatures
+SLH-DSA-128f,Signature,Level 1 (128-bit),"17,088 bytes",Conservative signatures
+HQC-192,KEM,Level 5 (256-bit),"4,097 bytes",Backup key establishment
+FN-DSA-512,Signature,Level 1 (128-bit),666 bytes,Bandwidth-efficient signatures

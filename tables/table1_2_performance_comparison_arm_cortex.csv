@@ -1,0 +1,8 @@
+Algorithm,Operation,Clock Cycles,Energy (mJ),Overhead vs. ECDSA
+ECDSA-P256,Sign,"21,000",0.030,1.0x (baseline)
+ECDSA-P256,Verify,"60,000",0.086,1.0x (baseline)
+ML-DSA-44,Sign,"737,000",1.054,35.1x
+ML-DSA-65,Sign,"1,147,000",1.640,54.6x
+ML-DSA-87,Sign,"2,343,000",3.351,111.6x
+SLH-DSA-128f,Sign,"22,600,000",32.330,"1,076.2x"
+FN-DSA-512,Sign,"893,000",1.277,42.5x

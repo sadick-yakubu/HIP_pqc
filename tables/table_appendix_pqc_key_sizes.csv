@@ -1,0 +1,13 @@
+Algorithm,FIPS Document,Security Level,Public Key Size,Private Key Size,Signature/CT Size
+ML-KEM-512,FIPS 203,Level 1 (128-bit),800 bytes,"1,632 bytes",768 bytes
+ML-KEM-768,FIPS 203,Level 3 (192-bit),"1,184 bytes","2,400 bytes","1,088 bytes"
+ML-KEM-1024,FIPS 203,Level 5 (256-bit),"1,568 bytes","3,168 bytes","1,568 bytes"
+ML-DSA-44,FIPS 204,Level 2 (128-bit),"1,312 bytes","2,560 bytes","2,420 bytes"
+ML-DSA-65,FIPS 204,Level 3 (192-bit),"1,952 bytes","4,032 bytes","3,309 bytes"
+ML-DSA-87,FIPS 204,Level 5 (256-bit),"2,592 bytes","4,896 bytes","4,627 bytes"
+SLH-DSA-128f,FIPS 205,Level 1 (128-bit),32 bytes,64 bytes,"17,088 bytes"
+SLH-DSA-128s,FIPS 205,Level 1 (128-bit),32 bytes,64 bytes,"7,856 bytes"
+SLH-DSA-256f,FIPS 205,Level 5 (256-bit),64 bytes,128 bytes,"49,856 bytes"
+HQC-128,In progress,Level 1 (128-bit),"2,247 bytes","2,291 bytes","4,481 bytes"
+HQC-192,In progress,Level 5 (256-bit),"4,097 bytes","4,225 bytes","8,193 bytes"
+FN-DSA-512,In progress,Level 1 (128-bit),897 bytes,"1,281 bytes",666 bytes

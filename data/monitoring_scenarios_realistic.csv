@@ -1,0 +1,7 @@
+Scenario,Frequency (Hz),CRD (s),Max Batch Size,HIP ML-DSA-65 (J/24h),Naive PQC ML-DSA-65 (J/24h),Energy Reduction vs Naive PQC
+ECG (high acuity),250,10,2500,20.26,13936.05,99.9%
+ECG (normal),250,18,4500,17.79,13936.05,99.9%
+SpO2,1,30,30,1.92,55.74,96.6%
+Blood Pressure,1,60,60,0.99,55.74,98.2%
+Temperature,0.1,300,30,0.19,5.57,96.6%
+Multi-parameter (ECG+SpO2),251,10,2500,20.34,13991.79,99.9%

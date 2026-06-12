@@ -1,0 +1,5 @@
+CRD Class,Max Batch Size,Batch Duration (s),Max Latency (s),CRD Compliance
+Class A (Critical),2500,10.0,10.0,Yes (within 10s)
+Class B (Significant),4500,18.0,18.0,Yes (within 18s)
+Class C (Minor),7500,30.0,30.0,Yes (within 30s)
+Low-frequency,30,300.0,0.12,Yes (well within)

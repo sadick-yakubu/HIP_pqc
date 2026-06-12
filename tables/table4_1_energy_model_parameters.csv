@@ -1,0 +1,9 @@
+Operation,Clock Cycles,Energy (uJ),Frequency in HIP
+HMAC-SHA256 (64B payload),"1,200",0.68,Per packet (Tier 1)
+ML-DSA-65 Sign,"1,147,000",653.2,Per batch (Tier 2)
+ML-DSA-65 Verify,"307,000",174.8,Per batch (Tier 2)
+ML-KEM-768 Encaps,"94,000",53.6,Per session (handshake)
+ML-KEM-768 Decaps,"111,000",63.3,Per session (handshake)
+ECDSA-P256 Sign,"21,000",12.0,Baseline comparison
+ECDSA-P256 Verify,"60,000",34.2,Baseline comparison
+SHA-256 (64B),800,0.46,Hash chain base

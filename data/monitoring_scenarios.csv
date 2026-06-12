@@ -1,0 +1,7 @@
+Scenario,Frequency (Hz),CRD (s),Max Batch Size,Energy Reduction vs Naive PQC
+ECG (high acuity),250,10,2500,89.7%
+ECG (normal),250,18,4500,94.3%
+SpO2,1,30,30,94.8%
+Blood Pressure,1,60,60,97.3%
+Temperature,0.1,300,30,98.6%
+Multi-parameter (ECG+SpO2),250,10,2500,89.7%
